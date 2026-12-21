@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annu&#39;s Gallery</title>
+<meta name="description" content="Moments worth keeping">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- To change the name or tagline, edit the <title> above and the two lines below. -->
+<header class="hero">
+  <h1>Annu&#39;s Gallery</h1>
+  <p class="tagline">Moments worth keeping</p>
+  <p class="count" id="count"></p>
+</header>
+
+<nav class="filters" id="filters" aria-label="Filter gallery"></nav>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No photos or videos yet. Upload some into the <code>media</code> folder.</p>
+  <div id="more" aria-hidden="true"></div>
+</main>
+
+<footer class="foot">&copy; <span id="year"></span> Annu&#39;s Gallery</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Viewer" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">&lsaquo;</button>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">&rsaquo;</button>
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
